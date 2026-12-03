@@ -3,7 +3,7 @@ const jwt=require("jsonwebtoken");
 const JWT_SECRET="USER_APP";
 const mongoose=require("mongoose");
 const  { UserModel,TodoModel }=require('./db');
-await mongoose.connect("mongodb+srv://sawarnitiwari05_db_user:ZnbgZRhjDlLFtUc1@cluster0.5k6jicx.mongodb.net/todo-app-sawarni");
+mongoose.connect("mongodb+srv://sawarnitiwari05_db_user:ZnbgZRhjDlLFtUc1@cluster0.5k6jicx.mongodb.net/todo-app-sawarni");
 
 const app=express();
 app.use(express.json());
